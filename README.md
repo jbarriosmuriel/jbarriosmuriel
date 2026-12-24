@@ -2,7 +2,7 @@
 
 De profesión, llevo los datos y la IA a grandes empresas. En mi tiempo libre estudio finanzas cuantitativas y cuento lo que voy aprendiendo.
 
-[LinkedIn](https://www.linkedin.com/in/jbarriosmuriel/) · [Substack](ENLACE)
+[LinkedIn](https://www.linkedin.com/in/jbarriosmuriel/) · [Substack](https://github.com/jbarriosmuriel/backtest-en-diez-preguntas.git)
 
 ---
 
